@@ -1,0 +1,88 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Header */
+header{
+    background:#333;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:orange;
+}
+
+/* Hero Section */
+.hero{
+    background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") no-repeat center/cover;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-top:10px;
+}
+
+/* Menu Section */
+.menu{
+    padding:40px;
+    text-align:center;
+    background:#ee1c1c;
+}
+
+.menu h2{
+    margin-bottom:20px;
+}
+
+.food{
+    background:black;
+    margin:15px auto;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+/* About Section */
+.about{
+    padding:40px;
+    text-align:center;
+}
+
+/* Contact Section */
+.contact{
+    padding:40px;
+    text-align:center;
+    background:#f3e04f;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
